@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anmeldung | Safe Haven</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Safe Haven</div>
+    <nav class="site-nav">
+      <a href="info.html">Infos</a>
+      <a href="conditions.html">Bedingungen</a>
+      <a href="register.html" class="primary-link">Anmelden</a>
+    </nav>
+  </header>
+
+  <main class="content-page">
+    <section class="content-panel form-panel">
+      <span class="eyebrow">Anmeldeformular</span>
+      <h1>Trete Safe Haven bei</h1>
+      <p>Fülle das Formular aus, damit unser Team deine Anfrage prüfen kann. Wir melden uns innerhalb von 24 Stunden.</p>
+
+      <form id="signup-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required placeholder="Vor- und Nachname" />
+
+        <label for="email">E-Mail</label>
+        <input type="email" id="email" name="email" required placeholder="name@example.com" />
+
+        <label for="phone">Telefon</label>
+        <input type="tel" id="phone" name="phone" placeholder="optional" />
+
+        <label for="reason">Warum möchtest du beitreten?</label>
+        <textarea id="reason" name="reason" rows="5" required placeholder="Erzähle uns kurz von dir"></textarea>
+
+        <label for="iban">IBAN</label>
+        <input type="text" id="iban" name="iban" required placeholder="DE89 3704 0044 0532 0130 00" />
+
+        <label for="bic">BIC</label>
+        <input type="text" id="bic" name="bic" required placeholder="COBADEFFXXX" />
+
+        <div class="terms-box">
+          <h2>Allgemeine Geschäftsbedingungen</h2>
+          <p>Mit der Anmeldung erklärst du dich einverstanden mit unseren AGB und der Erhebung der angegebenen Bankdaten zur Verwaltung deiner Mitgliedschaft. Die Informationen werden ausschließlich intern genutzt.</p>
+          <p>Du bestätigst außerdem, dass du die Regeln und Bedingungen der Gemeinschaft gelesen hast und ihnen zustimmst.</p>
+        </div>
+
+        <label class="checkbox-label">
+          <input type="checkbox" id="terms" required />
+          Ich habe die <a href="agb.html">AGB</a> gelesen und stimme ihnen zu.
+        </label>
+
+        <button type="submit" class="button">Anfrage senden</button>
+        <div id="form-message" class="form-message"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Safe Haven | Beyond the ashes a sanctuary remains.</p>
+    <a href="index.html" class="button secondary">Zur Startseite</a>
+  </footer>
+</body>
+</html>
